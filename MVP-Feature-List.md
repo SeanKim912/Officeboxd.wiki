@@ -17,7 +17,7 @@
 ## Films
 * Films not already in the application database can be added with information such as posters, synopses, runtime, directors, etc.
 * Films can then be viewed and fully interacted with by other users after creation.
-* Films can be edited or deleted by the user that created them.
+* Films can be edited or deleted by the administrator account if information is incorrect, duplicate, or otherwise not meeting criteria.
 
 ## Collections
 * Users can create a customized collection of films based on their preferred criteria such as director or their personal Top 10 list.
